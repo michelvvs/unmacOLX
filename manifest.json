@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "OLX Term Filter",
+  "version": "1.0",
+  "description": "Filtra itens nas pesquisas da OLX baseado em termos definidos pelo usuário.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.olx.com.br/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Filtro OLX"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.olx.com.br/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
